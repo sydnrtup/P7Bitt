@@ -88,6 +88,15 @@ internal fun SettingsUiRegistryBuilder.registerAppearanceSettings(host: SharedSe
         tone = SettingsTone.ORANGE,
         subtitle = stringResource(Res.string.settings_appearance_overview),
     ) {
+        group("p7bittThemeStudio", "P7Bitt Studio") {
+            custom(
+                id = "p7bittPresets",
+                title = "P7Bitt Theme Studio",
+                description = "Koleksi tema 1-tap eksklusif P7Bitt",
+            ) {
+                P7BittThemeStudio(host = host)
+            }
+        }
         group("theme", stringResource(Res.string.appearance_theme)) {
             choice(
                 id = "themeMode",
